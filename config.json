@@ -1,0 +1,31 @@
+import json
+{
+  "language": "en",
+  "theme": "purple",
+  "silent_mode": false,
+  "expert_mode": false,
+  "auto_log": true,
+  "log_path": "./ST3_Hide.log",
+  "hotkeys": {
+    "quick_clean": "Ctrl+Alt+C",
+    "show_hide_window": "Ctrl+Alt+H"
+  },
+  "exclusions": [],
+  "browser_list": [
+    "Chrome",
+    "Edge",
+    "Firefox",
+    "Opera",
+    "Brave",
+    "Yandex",
+    "Vivaldi",
+    "Torch",
+    "Sleipnir",
+    "Maxthon"
+  ],
+  "auto_schedule": {
+    "enabled": false,
+    "interval": "weekly",
+    "time": "03:00"
+  }
+}
