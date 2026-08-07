@@ -4,19 +4,14 @@
 
 LANGUAGES = {
     "en": {
-        # Main window
         "title": "ST3_Hide - Digital Footprint Cleaner",
         "version": "Version 2.0.0",
-        
-        # Menu items
         "dashboard": "Dashboard",
         "hide_files": "Hide Files",
         "system_cleaner": "System Cleaner",
         "eraser": "Eraser",
         "settings": "Settings",
         "about": "About",
-        
-        # Buttons
         "start": "Start",
         "stop": "Stop",
         "clean": "Clean",
@@ -26,27 +21,20 @@ LANGUAGES = {
         "reset": "Reset",
         "select_file": "Select File",
         "select_folder": "Select Folder",
-        
-        # Messages
         "operation_completed": "Operation completed successfully",
         "operation_failed": "Operation failed",
         "admin_required": "Administrator privileges required",
         "confirm_action": "Are you sure?",
     },
     "ru": {
-        # Main window
         "title": "ST3_Hide - Очистка цифровых следов",
         "version": "Версия 2.0.0",
-        
-        # Menu items
         "dashboard": "Главная",
         "hide_files": "Скрытие файлов",
         "system_cleaner": "Очистка системы",
         "eraser": "Удаление",
         "settings": "Настройки",
         "about": "О программе",
-        
-        # Buttons
         "start": "Начать",
         "stop": "Остановить",
         "clean": "Очистить",
@@ -56,8 +44,6 @@ LANGUAGES = {
         "reset": "Сброс",
         "select_file": "Выбрать файл",
         "select_folder": "Выбрать папку",
-        
-        # Messages
         "operation_completed": "Операция завершена успешно",
         "operation_failed": "Операция не удалась",
         "admin_required": "Требуются права администратора",

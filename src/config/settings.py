@@ -37,13 +37,11 @@ def load_config() -> Dict[str, Any]:
         if CONFIG_FILE.exists():
             with open(CONFIG_FILE, 'r', encoding='utf-8') as f:
                 config = json.load(f)
-                # Merge with defaults to handle missing keys
                 merged = {**DEFAULT_CONFIG, **config}
                 return merged
     except Exception:
         pass
     
-    # Create default config
     save_config(DEFAULT_CONFIG)
     return DEFAULT_CONFIG.copy()
 

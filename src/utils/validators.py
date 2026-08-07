@@ -30,7 +30,7 @@ def is_valid_directory(path: Union[str, Path]) -> bool:
         return False
 
 def is_system_path(path: Union[str, Path]) -> bool:
-    """Check if path is a critical system path that shouldn't be deleted"""
+    """Check if path is a critical system path"""
     critical_paths = [
         'C:\\Windows',
         'C:\\Program Files',
@@ -45,4 +45,4 @@ def is_system_path(path: Union[str, Path]) -> bool:
                 return True
         return False
     except Exception:
-        return True  # Default to safe side
+        return True
